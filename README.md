@@ -1,16 +1,46 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Radhika Gupta 👋</h1>
 
-<!--
-**radhika-codes25/radhika-codes25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">BTech CSE Student | Aspiring Software Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Building my foundation in programming, problem-solving and software development.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 BTech Computer Science Engineering student
+- 🌱 Currently learning Python and Data Structures & Algorithms
+- 💡 Interested in software development and building practical projects
+- 🎯 Working towards becoming a skilled software developer
+- 📚 Believe in learning by building and improving every day
+
+---
+
+## 🛠️ Technologies I'm Learning
+
+- Python
+- Data Structures & Algorithms
+- Git & GitHub
+- HTML & CSS
+
+---
+
+## 📌 Goals
+
+- Strengthen my programming fundamentals
+- Practice problem-solving consistently
+- Build meaningful projects
+- Learn full-stack development
+- Contribute to open-source projects
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [@radhika-codes25](https://github.com/radhika-codes25)
+
+---
+
+*Learning, building, and improving one step at a time.* 🚀
